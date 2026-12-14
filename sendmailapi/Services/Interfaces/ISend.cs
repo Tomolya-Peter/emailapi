@@ -2,11 +2,8 @@
 
 namespace sendmailapi.Services.Interfaces
 {
-    public interface Send : ISend
+    public interface  ISend
     {
-        public void SendEmail(SendMailDto sendMailDto) 
-        {
-            throw new NotImplementedException();
-        }
+      Task SendEmailAsync(SendMailDto sendMailDto, CancellationToken cancellationToken = default);
     }
 }
